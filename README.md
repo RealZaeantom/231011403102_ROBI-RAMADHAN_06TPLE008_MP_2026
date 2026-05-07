@@ -1,17 +1,26 @@
-# uts
+# UTS  ROBI RAMADHAN Mobile Programming 2026
 
-UTS Mobile Programming
+## Soal 1 — Desain Layout
+  Saya merancang sebuah halaman aplikasi Flutter untuk menampilkan **informasi workshop kampus**.
+  Desain dibuat sederhana dengan fokus pada keterbacaan dan kemudahan interaksi.
 
-## Getting Started
+### Komponen yang digunakan:
+- **AppBar** → menampilkan judul aplikasi "Workshop Kampus".
+- **Card** → membungkus informasi workshop agar terlihat rapi dan terpisah dari background.
+- **Column** → menyusun teks informasi secara vertikal.
+- **Text** → menampilkan detail workshop (judul, tanggal, lokasi, kuota).
+- **ElevatedButton** → tombol aksi untuk mendaftar.
 
-This project is a starting point for a Flutter application.
+### Alasan Desain & UX:
+- **Rapi dan mudah dibaca**: informasi workshop ditampilkan dalam satu kartu dengan jarak antar elemen yang cukup.
+- **Hierarki visual jelas**: judul workshop ditampilkan dengan font lebih besar dan tebal.
+- **Interaktif**: tombol "Daftar" memudahkan pengguna melakukan aksi langsung.
+- **Responsif**: menggunakan `ListView` agar tampilan tetap bisa di-scroll jika konten bertambah.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Soal 2 — Implementasi Layout Flutter
+Kode implementasi ada di file `lib/main.dart`.
+Hasil run aplikasi menampilkan halaman dengan judul "Workshop Kampus" dan kartu informasi workshop sesuai desain.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Soal 2 – Implementasi Layout Flutter dengan keterangan bahwa kode ada di lib/main.dart
